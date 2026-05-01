@@ -1,0 +1,8 @@
+{
+    "python.defaultInterpreterPath": ".venv\\Scripts\\python.exe",
+    "python.interpreterPath": ".venv\\Scripts\\python.exe",
+    "python.pythonPath": ".venv\\Scripts\\python.exe",
+    "python.analysis.extraPaths": [
+        "c:\\Users\\chand\\Pictures\\pdf to word converter"
+    ]
+}
